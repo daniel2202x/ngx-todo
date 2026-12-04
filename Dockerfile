@@ -1,4 +1,4 @@
-FROM node:26.13 AS builder
+FROM node:26.14 AS builder
 ARG TAG_NAME
 ARG TARGET_ENV=prod
 WORKDIR /app
